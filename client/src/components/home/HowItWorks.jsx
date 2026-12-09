@@ -25,7 +25,7 @@ function HowItWorks() {
   ];
 
   return (
-    <section className="how-it-works">
+    <section className="how-it-works" id="how-it-works">
       <h2>How It Works</h2>
       <p className="section-description">
         Get career guidance in just four simple steps.

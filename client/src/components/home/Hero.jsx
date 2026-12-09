@@ -1,4 +1,5 @@
 import "./Hero.css";
+import { Link } from "react-router-dom";
 
 function Hero() {
   return (
@@ -15,8 +16,12 @@ function Hero() {
         </p>
 
         <div className="hero-buttons">
-          <button className="primary-btn">Get Started</button>
-          <button className="secondary-btn">Learn More</button>
+          <Link className="primary-btn" to="/register">
+            Get Started
+          </Link>
+          <a className="secondary-btn" href="#how-it-works">
+            Learn More
+          </a>
         </div>
       </div>
     </section>
